@@ -11,6 +11,27 @@
 
 ![image](https://user-images.githubusercontent.com/5870528/188362676-b942c37b-8b0c-432d-b701-befc0e115afa.png)
 
+**Transcript** of _banner.bas_
+
+```bas
+10 SCREEN 3,4,4
+20 CLS
+30 PRINT"CONNEXI5 V1.0"
+40 PRINT"(C)2022 DAVID SPORN"
+50 PRINT"FREE SOFTWARE - GPL V3"
+```
+
+**Transcript** of _banner2.bas_
+
+```bas
+10 SCREEN 3,4,4
+20 CLS
+30 PRINT"Connexi5 v1.0"
+40 PRINT"(c)2022 David SPORN"
+50 PRINT"Free Software - GPL v3"
+```
+
+
 
 **Hex dump of the tape image**
 ```
