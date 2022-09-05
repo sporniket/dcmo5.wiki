@@ -1,3 +1,28 @@
+# Line format
+
+* 2 bytes : next line pointer or null for the last line
+* 2 bytes : line number in big endian format
+* n bytes until 0 : the tokenized line.
+
+# Simple byte tokens
+
+|Opcode|Instruction|
+|---|---|
+|||
+|`9d`|cls|
+|||
+|`ab`|print|
+|||
+
+# Double byte tokens -- ff
+
+|Opcode|Instruction|
+|---|---|
+|||
+|`ff a4`|screen|
+|||
+
+
 # Bibliography
 
 * [GW-BASIC tokenized file](http://fileformats.archiveteam.org/wiki/GW-BASIC_tokenized_file)
