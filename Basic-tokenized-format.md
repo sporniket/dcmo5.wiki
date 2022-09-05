@@ -1,3 +1,5 @@
+> All the information here : http://pulkomandy.tk/wiki/doku.php?id=documentations:basic_internals
+
 # Line format
 
 * 2 bytes : pointer to next line or null for the last line ; base address seems to be `25 a4`
