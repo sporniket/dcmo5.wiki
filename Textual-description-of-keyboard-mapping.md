@@ -35,7 +35,7 @@ openFile("the mapping file")
 
 This file sums up the mapping between the MO5 scancode and the key that it is mapped to, and prefill the supplémental layers with -1 (replace the `x` placeholder by the actual scancode
 
-```
+```shell
 # Format de mapping clavier
 name=Bepo Mapping
 model=mo5
