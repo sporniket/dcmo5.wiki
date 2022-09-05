@@ -1,7 +1,7 @@
 # Line format
 
-* 2 bytes : next line pointer or null for the last line
-* 2 bytes : line number in big endian format
+* 2 bytes : pointer to next line or null for the last line ; base address seems to be `25 a4`
+* 2 bytes : line number in big endian format, eg `00 14` for line number 20
 * n bytes until 0 : the tokenized line.
 
 # Simple byte tokens
