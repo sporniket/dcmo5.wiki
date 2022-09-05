@@ -1,3 +1,8 @@
+# Bibliography
+
+* [GW-BASIC tokenized file](http://fileformats.archiveteam.org/wiki/GW-BASIC_tokenized_file)
+* [GW-BASIC tokenised program format](http://www.chebucto.ns.ca/~af380/GW-BASIC-tokens.html)
+
 # Reference material
 
 ## Two small programs
