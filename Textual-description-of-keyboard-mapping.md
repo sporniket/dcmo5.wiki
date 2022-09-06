@@ -1,3 +1,10 @@
+> Implement format using json. 
+>
+> json libraries with compatible licenses : 
+> * https://wiki.gnome.org/action/show/Projects/JsonGlib?action=show&redirect=JsonGlib (LGPL 2.1)
+> * https://github.com/skeeto/pdjson (Public Domain)
+> * https://github.com/thestr4ng3r/nxjson (GPL 3)
+
 # Principles
 
 * There is a default mapping (_layer 0_) that maps a scancode to the MO5 scancode.
